@@ -21,9 +21,9 @@ class AuthController extends Controller
 
         if (Auth::attempt($credentials)) {
             if (Auth::user()->role == "admin") {
-                return redirect('admin');
+                return redirect('admin/laporan');
             }
-            return redirect('user');
+            return redirect('laporan');
         }
         return back()->withErrors([
             'email' => 'Email atau Password salah'

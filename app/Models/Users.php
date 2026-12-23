@@ -11,7 +11,7 @@ class Users extends Authenticatable
     use Notifiable;
     protected $connection = "mysql";
     protected $primaryKey = 'id';
-    protected $table = "form_support";
+    protected $table = "users";
     public $incrementing = true;
     public $timestamps = true;
 }
