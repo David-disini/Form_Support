@@ -12,4 +12,7 @@
         </div>
         <button type="submit" class="btn btn-primary">Submit</button>
     </form>
+    @if ($errors->any())
+        <p style="color: red">{{ $errors->first() }}</p>
+    @endif
 @endsection

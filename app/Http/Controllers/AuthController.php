@@ -20,13 +20,13 @@ class AuthController extends Controller
         ]);
 
         if (Auth::attempt($credentials)) {
-            if (Auth::user()->role == "Admin") {
-                return redirect('admin/home');
+            if (Auth::user()->role == "admin") {
+                return redirect('admin');
             }
-            return redirect('user/home');
+            return redirect('user');
         }
         return back()->withErrors([
-            'email' => 'Email ayau Password salah'
+            'email' => 'Email atau Password salah'
         ])->onlyInput('email');
     }
 
